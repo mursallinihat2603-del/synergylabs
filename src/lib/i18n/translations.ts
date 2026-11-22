@@ -1150,6 +1150,30 @@ export const translations: Record<string, readonly [string, string]> = {
     "Сообщено пользователем · не проверено",
     "İstifadəçi bildirib · yoxlanılmayıb"
   ],
+  "Exact time on Mars right now": [
+    "Точное время на Марсе сейчас",
+    "Marsda indi dəqiq vaxt"
+  ],
+  "Mars Coordinated Time": [
+    "Марсианское координированное время",
+    "Mars koordinasiya vaxtı"
+  ],
+  "Local time at Jezero (Perseverance)": [
+    "Местное время в Езеро (Perseverance)",
+    "Jezero üzrə yerli vaxt (Perseverance)"
+  ],
+  "Local time at Gale (Curiosity)": [
+    "Местное время в Гейле (Curiosity)",
+    "Gale üzrə yerli vaxt (Curiosity)"
+  ],
+  "Sol": [
+    "Сол",
+    "Sol"
+  ],
+  "Based on Mars Sol Date; not a mission-specific clock.": [
+    "Рассчитано по Mars Sol Date; это не часы конкретной миссии.",
+    "Mars Sol Date əsasında hesablanır; konkret missiyanın saatı deyil."
+  ],
   "SOL": [
     "СОЛ",
     "SOL"
