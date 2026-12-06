@@ -13,10 +13,11 @@ export const GALE_LNG_EAST = 137.44; // Curiosity landing site
 const pad = (v: number) => String(v).padStart(2, '0');
 
 function clock(hours: number) {
-  const h = ((hours % 24) + 24) % 24;
-  const hh = Math.floor(h);
-  const mm = Math.floor((h - hh) * 60);
-  const ss = Math.floor(((h - hh) * 60 - mm) * 60);
+  // Julian-date arithmetic can land microseconds below an exact second.
+  const seconds = ((Math.floor(hours * 3600 + 0.0001) % 86400) + 86400) % 86400;
+  const hh = Math.floor(seconds / 3600);
+  const mm = Math.floor((seconds % 3600) / 60);
+  const ss = seconds % 60;
   return `${pad(hh)}:${pad(mm)}:${pad(ss)}`;
 }
 

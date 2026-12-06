@@ -5,6 +5,7 @@ import {Map as MapIcon,Route as RouteIcon,TriangleAlert,Search,Layers,Wind,Radia
 import {Button} from '@/components/ui/button';
 import {ExplorerNavigation} from '@/components/ExplorerNavigation';
 import {LanguageSwitcher} from '@/components/LanguageSwitcher';
+import {MarsClock} from '@/components/MarsClock';
 import aiLogo from '@/assets/synergy-ai-logo.png.asset.json';
 import {MadeInAzerbaijan,AzerbaijanFlag} from '@/components/MadeInAzerbaijan';
 import {SourceBadge} from '@/components/SourceBadge';
