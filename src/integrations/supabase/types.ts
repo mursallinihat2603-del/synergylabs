@@ -16,17 +16,18 @@ export type Database = {
     Tables: {
       assistant_history: {
         Row: {
-          messages: Json
+          messages: NonNullable<Json>
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
-          messages?: Json
+          messages?: NonNullable<Json>
           updated_at?: string
           user_id: string
         }
         Update: {
-          messages?: Json
+          messages?: NonNullable<Json>
           updated_at?: string
           user_id?: string
         }
@@ -44,6 +45,7 @@ export type Database = {
           likes: string
           work_or_education: string
         }
+        ComputedFields: never
         Insert: {
           age: number
           country: string
