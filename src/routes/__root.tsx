@@ -84,6 +84,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
+      { name: "google-site-verification", content: "eUf4oJIG0sJAyb8ISJLhzY953V6Ak8UC4aWmBfbMNfA" },
       { title: "Synergy Labs" },
       { name: "description", content: "Mars surface exploration with NASA and USGS mapping." },
       { name: "author", content: "Synergy Labs" },
