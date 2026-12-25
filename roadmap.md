@@ -1,4 +1,5 @@
 # Synergy Labs
+- [ ] Check public YouTube, Instagram and TikTok names and website links — waiting for the owner’s profile URLs
 - [x] Add inspectable, collectible rover-driving rocks with documented Mars names and reference-based forms; distinguish replicas from NASA photography
 - [x] Add shareable landmark and route links plus a one-page homework export
 - [x] Upgrade planning with verified numeric MOLA elevations, selectable rover slope limits and exceedance warnings
