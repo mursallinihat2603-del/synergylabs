@@ -1,6 +1,5 @@
 # Synergy Labs
-- [x] Add a separate €4.99 advertising offer page with navigation and clearly locked payment/publication controls
-- [ ] Enable secure payment and paid app publication — €4.99 for 30 days, seller Azerbaijan; blocked because Lovable Payments is unavailable for this seller country and product; needs a supported external payment arrangement
+- [x] Remove the advertising page and navigation link
 - [ ] Check public YouTube, Instagram and TikTok names and website links — waiting for the owner’s profile URLs
 - [x] Add inspectable, collectible rover-driving rocks with documented Mars names and reference-based forms; distinguish replicas from NASA photography
 - [x] Add shareable landmark and route links plus a one-page homework export
