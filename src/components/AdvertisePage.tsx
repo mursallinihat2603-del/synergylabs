@@ -16,9 +16,10 @@ export function AdvertisePage() {
     <section className="advertise-offer" aria-label={t('Advertising offer')}>
      <h2>{t('Your app on Synergy Labs')}</h2>
      <div className="advertise-price">€4.99 <span>{t('One-time payment')}</span></div>
+     <p>{t('30 days of advertising')}</p>
      <ol><li>{t('Pay securely')}</li><li>{t('Add your app name, website and description')}</li><li>{t('Publish your advertisement')}</li></ol>
      <Button disabled variant="glow" size="lg" aria-describedby="advertise-payment-status"><CreditCard/>{t('Pay €4.99')}</Button>
-     <p id="advertise-payment-status" role="status">{t('Payments are not open yet. Secure checkout and the listing duration must be confirmed before you can pay or publish.')}</p>
+     <p id="advertise-payment-status" role="status">{t('Payments are not open yet. A supported payment service must be connected before you can pay or publish.')}</p>
      <p>{t('Visitor numbers vary. No daily visitor count, clicks or results are guaranteed.')}</p>
     </section>
     <section className="advertise-details" aria-label={t('Your advertisement')}>

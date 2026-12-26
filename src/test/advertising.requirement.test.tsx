@@ -17,6 +17,7 @@ describe('App owners can view the €4.99 advertising offer',()=>{
   expect(await screen.findByRole('heading',{name:'Launch an ad for your app'})).toBeVisible();
   expect(screen.getByText('€4.99')).toBeVisible();
   expect(screen.getByText('One-time payment')).toBeVisible();
+  expect(screen.getByText('30 days of advertising')).toBeVisible();
   expect(screen.getByRole('link',{name:'Advertise'})).toHaveAttribute('href','/advertise');
  });
  it('An app owner sees that payment and publication are not available before checkout is ready',async()=>{
