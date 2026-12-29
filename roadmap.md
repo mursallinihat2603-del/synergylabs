@@ -1,4 +1,6 @@
 # Synergy Labs
+- [x] Add a localized New Year greeting from each visitor’s January 1, 2027 midnight until January 2 midnight, with a brief effect and dismiss control
+- [x] Style the New Year greeting with fireworks, confetti, a bold 2027 design and the requested “Synergy Labs congratulates your new year!” headline
 - [x] Remove the advertising page and navigation link
 - [ ] Check public YouTube, Instagram and TikTok names and website links — waiting for the owner’s profile URLs
 - [x] Add inspectable, collectible rover-driving rocks with documented Mars names and reference-based forms; distinguish replicas from NASA photography

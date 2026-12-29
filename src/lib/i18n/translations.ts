@@ -1,4 +1,8 @@
 export const translations: Record<string, readonly [string, string]> = {
+  "New Year celebration": ["Новогоднее поздравление", "Yeni il təbriki"],
+  "Synergy Labs congratulates your new year!": ["Synergy Labs поздравляет вас с Новым годом!", "Synergy Labs sizi Yeni il münasibətilə təbrik edir!"],
+  "Wishing you a joyful 2027, full of discovery. With love from Synergy Labs in Azerbaijan.": ["Желаем вам счастливого 2027 года, полного открытий. С любовью от Synergy Labs из Азербайджана.", "Sizə kəşflərlə dolu, sevincli 2027-ci il arzulayırıq. Azərbaycandan, Synergy Labs-dan sevgilərlə."],
+  "Dismiss New Year greeting": ["Закрыть новогоднее поздравление", "Yeni il təbrikini bağla"],
   "Measure line": ["Измерить линию", "Xətti ölç"],
   "Line measurement": ["Измерение линии", "Xətt ölçüləri"],
   "Close measurement": ["Закрыть измерение", "Ölçünü bağla"],

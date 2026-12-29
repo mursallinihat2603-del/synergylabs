@@ -14,6 +14,7 @@ import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import {AccountProvider} from '@/components/AccountProvider';
 import {LanguageProvider} from '@/components/LanguageProvider';
+import {NewYearCelebration} from '@/components/NewYearCelebration';
 
 function NotFoundComponent() {
   return (
@@ -133,7 +134,7 @@ function RootComponent() {
   return (
     <QueryClientProvider client={queryClient}>
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
-      <LanguageProvider><AccountProvider><Outlet /></AccountProvider></LanguageProvider>
+      <LanguageProvider><AccountProvider><Outlet /><NewYearCelebration /></AccountProvider></LanguageProvider>
     </QueryClientProvider>
   );
 }
