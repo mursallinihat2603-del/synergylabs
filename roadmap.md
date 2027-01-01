@@ -1,4 +1,5 @@
 # Synergy Labs
+- [ ] Replace estimates with source-verifiable data or unavailable states across the app — waiting for clarification on keeping or removing simulations
 - [x] Refine Habitat Alpha with a realistic NASA-reference interior while retaining its rest actions
 - [x] Add a localized New Year greeting from each visitor’s January 1, 2027 midnight until January 2 midnight, with a brief effect and dismiss control
 - [x] Style the New Year greeting with fireworks, confetti, a bold 2027 design and the requested “Synergy Labs congratulates your new year!” headline
